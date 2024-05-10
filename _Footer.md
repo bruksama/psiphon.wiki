@@ -1,0 +1,1 @@
+Được thực hiện và biên tập bởi Bruk, không (chưa) nhận bất kỳ đồng tiền quảng cáo nào.
