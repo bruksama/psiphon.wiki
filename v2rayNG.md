@@ -55,7 +55,7 @@ Cấu hình dạng trực tuyến thường có dạng là một liên kết (li
 
 Cách để nhập cấu hình dạng trực tuyến hoàn toàn giống với dạng cục bộ. Tuy nhiên sau khi nhập xong, bạn sẽ chẳng thấy có gì hiện lên màn hình chính của phần mềm cả. Lúc này bạn hãy ấn vào dấu **3 chấm**, ấn `Cập nhật các gói đăng ký`. Bây giờ trên màn hình sẽ xuất hiện các cấu hình.
 
-Cách sử dụng hoàn toàn tương tự như dạng cục bộ. Sau này, mỗi khi có thông báo từ phía nhà cung cấp, bạn chỉ cần cập nhật gói đăng ký là các cấu hình sẽ tự động được làm mới đồng bộ với cấu hình của nhà cung cấp. Hoặc bạn cũng có thể chọn tự động cập nhật mà tôi sẽ nói ở trong phần hướng dẫn tùy chỉnh phần mềm.
+Cách sử dụng hoàn toàn tương tự như dạng cục bộ. Sau này, mỗi khi có thông báo từ phía nhà cung cấp, bạn chỉ cần cập nhật gói đăng ký là các cấu hình sẽ tự động được làm mới đồng bộ với cấu hình của nhà cung cấp. Hoặc bạn cũng có thể chọn tự động cập nhật mà tôi sẽ nói ở trong phần [hướng dẫn thiết lập phần mềm](https://github.com/bruksama/psiphon/wiki/3.-C%C3%A1ch-t%C3%B9y-ch%E1%BB%89nh-c%C6%A1-b%E1%BA%A3n).
 
 ### Thay đổi sni
 > Thông thường, chúng ta sẽ thay đổi sni ở trang chủ nơi các bạn mua VPN rồi đó nhập cấu hình trực tuyến là sẽ sử dụng được ngay. Tuy nhiên nếu các bạn tìm được một cấu hình cục bộ hoặc sử dụng chung với người khác mà muốn thay đổi sni, chúng ta vẫn có thể tự thay đổi thủ công.
@@ -77,6 +77,6 @@ Sau cùng bạn ấn vào nút dấu `✓` ở góc trên bên phải màn hình
 ### allow in secure
 > Đối với một số cấu hình có cổng (port) 443, có thể bạn sẽ phải thay đổi thiết lập này mới có thể kết nối được cấu hình.
 
-Để thay đổi, bạn làm tương tự với việc chính sửa sni. Lúc này kéo xuống một tí, bạn sẽ bắt gặp mục tên là `allowInsecure`, ấn vào và chỉnh thành true sau đó lưu lại là bạn có thể kết nối được đến cấu hình.
+Để thay đổi, bạn làm tương tự với việc chính sửa sni. Lúc này kéo xuống một tí, bạn sẽ bắt gặp mục tên là `allowInsecure`, ấn vào và chỉnh thành `true` sau đó lưu lại là bạn có thể kết nối được đến cấu hình.
 
 ![1000000287](https://github.com/bruksama/psiphon/assets/42836598/5867eebd-df3e-4cc5-99de-fbe5de45f834)
