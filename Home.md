@@ -6,7 +6,3 @@ Trong bài hướng dẫn này sẽ bao gồm:
 - Cách tùy chỉnh cơ bản
 - Gợi ý một vài website bán VPN
 
-
-***
-
-Được thực hiện và biên tập bởi Bruk, không (chưa) nhận bất kỳ đồng tiền quảng cáo nào.
