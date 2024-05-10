@@ -1,0 +1,1 @@
+Đầu tiên, đảm bảo bạn đã đăng ký một gói nền. Để biết cần đăng ký gói nền nào, hãy liên hệ với bên bán VPN để biết VPN của họ hỗ trợ nền gì.
