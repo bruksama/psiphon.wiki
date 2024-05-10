@@ -72,7 +72,7 @@ Tại đây bạn có thể thay đổi sni phù hợp với gói nền của b�
 
 **Lưu ý: phải tắt VPN mới có thể thay đổi sni cho cấu hình đang sử dụng**
 
-Sau cùng bạn ấn vào nút dấu `✓` ở góc trên bên phải màn hình để lưu cấu hình lại và tiến hành kết nối lại.
+Sau cùng bạn ấn vào nút dấu `✓` ở góc trên bên phải màn hình để lưu cấu hình và tiến hành kết nối lại.
 
 ### allow in secure
 > Đối với một số cấu hình có cổng (port) 443, có thể bạn sẽ phải thay đổi thiết lập này mới có thể kết nối được cấu hình.
