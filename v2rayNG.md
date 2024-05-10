@@ -2,12 +2,12 @@
 
 ***
 
-### Bước 1. Tải xuống phần mềm
+### Tải xuống phần mềm
 > Như tôi đã đề cập, hãy ưu tiên tải từ nguồn Github. Bạn vẫn có thể tải v2rayNG từ nguồn Play Store, nhưng một khi có vấn đề gì trong quá trình sử dụng, hãy thử tải xuống từ nguồn Github.
 
 > Sau khi tải xuống phần mềm, hãy cấp đầy đủ quyền mà phần mềm yêu cầu. Có thể bao gồm quyền để sử dụng VPN, quyền được thông báo,...
 
-### Bước 2. Nhập cấu hình
+### Nhập cấu hình
 > Thông thường hiện nay bạn sẽ bắt gặp được 2 dạng cấu hình: đó là cấu hình dạng cục bộ và cấu hình dạng trực tuyến (subs, subscription). Chúng ta sẽ đi vào từng dạng cấu hình.
 
 #### Cấu hình dạng cục bộ
@@ -56,3 +56,20 @@ Cấu hình dạng trực tuyến thường có dạng là một liên kết (li
 Cách để nhập cấu hình dạng trực tuyến hoàn toàn giống với dạng cục bộ. Tuy nhiên sau khi nhập xong, bạn sẽ chẳng thấy có gì hiện lên màn hình chính của phần mềm cả. Lúc này bạn hãy ấn vào dấu **3 chấm**, ấn `Cập nhật các gói đăng ký`. Lúc này trên màn hình sẽ xuất hiện các cấu hình.
 
 Cách sử dụng hoàn toàn tương tự như dạng cục bộ. Sau này, mỗi khi có thông báo, bạn chỉ cần cập nhật gói đăng ký là các cấu hình sẽ tự động được làm mới đồng bộ với cấu hình của nhà cung cấp. Hoặc bạn cũng có thể chọn tự động cập nhật mà tôi sẽ nói ở trong phần hướng dẫn tùy chỉnh phần mềm.
+
+### Thay đổi sni
+> Thông thường, chúng ta sẽ thay đổi sni ở trang chủ nơi các bạn mua VPN rồi đó nhập cấu hình trực tuyến là sẽ sử dụng được ngay. Tuy nhiên nếu các bạn tìm được một cấu hình cục bộ hoặc sử dụng chung với người khác mà muốn thay đổi sni, chúng ta vẫn có thể tự thay đổi thủ công.
+
+Đầu tiên ấn vào biểu tượng cây bút trong mục cấu hình.
+
+![1000000281](https://github.com/bruksama/psiphon/assets/42836598/2a92a7df-ca7d-442a-ad9b-17409de67308)
+
+Lúc này màn hình tùy chỉnh hiện ra, bạn kéo xuống và tìm mục `host`.
+
+![1000000283](https://github.com/bruksama/psiphon/assets/42836598/344c3fff-7b48-4f0a-bd8c-b372c599e64c)
+
+Tại đây bạn có thể thay đổi sni phù hợp với gói nền của bản thân. Để biết phải thay sni nào, bạn có thể hỏi nhà cung cấp VPN hoặc nhờ sự hỗ trợ của những người dùng khác.
+
+**Lưu ý: phải tắt VPN mới có thể thay đổi sni cho cấu hình đang sử dụng**
+
+Sau cùng bạn ấn vào nút dấu `✓` ở góc trên bên phải màn hình để lưu cấu hình lại và tiến hành kết nối lại.
