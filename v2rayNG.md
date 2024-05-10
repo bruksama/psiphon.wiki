@@ -8,9 +8,30 @@
 > Sau khi tải xuống phần mềm, hãy cấp đầy đủ quyền mà phần mềm yêu cầu. Có thể bao gồm quyền để sử dụng VPN, quyền được thông báo,...
 
 ### Bước 2. Nhập cấu hình
-
 > Thông thường hiện nay bạn sẽ bắt gặp được 2 dạng cấu hình: đó là cấu hình dạng cục bộ và cấu hình dạng trực tuyến (subs, subscription). Chúng ta sẽ đi vào từng dạng cấu hình.
 
 #### Cấu hình dạng cục bộ
+> Cấu hỉnh dạng cục bộ là cấu hình khi bạn nhập vào thì sẽ không có sự thay đổi trong suốt quá trình sử dụng. Trừ khi bạn là người tùy chỉnh.
 
-Cấy 
+Để sử dụng cấu hình dạng cục bộ, bạn hãy tìm tại nơi cung cấp VPN cho bạn những đoạn mã có dạng như:
+> vmess://abc123def...
+
+> vless://abc123def...
+
+> ...
+
+Hãy sao chép toàn bộ những đoạn mã đó, sau đó mở phần mềm v2rayNG lên. Tại góc phía trên màn hình, ấn vào dấu `+` và chọn `Nhập cấu hình từ Clipboard`.
+
+![1000000268](https://github.com/bruksama/psiphon/assets/42836598/afabee86-d5b1-46b5-84a5-2140fcfd353c)
+
+Nếu nhà cung cấp VPN đưa cho bạn một mã `QR`, hãy chọn `Nhập cấu hình từ mã QR` rồi sau đó dùng máy ảnh để quét mã QR đó.
+
+Lúc này tại màn hình chính của phần mềm sẽ xuất hiện những mục gọi là cấu hình mạng.
+
+![1000000270](https://github.com/bruksama/psiphon/assets/42836598/4797adfb-376b-426e-a6a7-f92f98908968)
+
+Bây giờ chúng ta sẽ tiến hành kiểm tra tốc độ phản hồi của cấu hình. Tại màn hình chính của phần mềm, ở góc phía trên bên phải, ấn vào dấu **3 chấm**, chọn `Test HTTP tất cả máy chủ`. Lúc này, ở bên cạnh cấu hình sẽ xuất hiện một con số, đó chính là `url ping` mà tôi đã đề cập trong phần thuật ngữ.
+
+![1000000272](https://github.com/bruksama/psiphon/assets/42836598/c2c4cc28-dfda-4366-8b47-d5618af5db83)
+
+Để kết nối, hãy ấn vào chọn cấu hình có độ trễ phản hồi thấp nhất, sau đó ấn vào nút kết nối ở góc phía dưới màn hình.
