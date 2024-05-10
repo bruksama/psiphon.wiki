@@ -8,6 +8,9 @@
 > Sau khi tải xuống phần mềm, hãy cấp đầy đủ quyền mà phần mềm yêu cầu. Có thể bao gồm quyền để sử dụng VPN, quyền được thông báo,...
 
 ### Bước 2. Nhập cấu hình
-Thông thường hiện nay bạn sẽ bắt gặp được 2 dạng cấu hình: đó là cấu hình dạng cục bộ và cấu hình dạng trực tuyến (subs, subscription). Chúng ta sẽ đi vào từng dạng cấu hình.
+
+> Thông thường hiện nay bạn sẽ bắt gặp được 2 dạng cấu hình: đó là cấu hình dạng cục bộ và cấu hình dạng trực tuyến (subs, subscription). Chúng ta sẽ đi vào từng dạng cấu hình.
 
 #### Cấu hình dạng cục bộ
+
+Cấy 
