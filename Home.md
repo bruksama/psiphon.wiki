@@ -1,1 +1,1 @@
-Welcome to the psiphon wiki!
+Look at sidebar!
