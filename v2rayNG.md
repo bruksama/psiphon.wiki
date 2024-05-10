@@ -52,3 +52,7 @@ Lúc này màn hình sẽ hiện ra trạng thái kết nối của máy chủ.
 Cấu hình dạng trực tuyến thường có dạng là một liên kết (link) hoặc có dạng
 
 > sub://abc123def...
+
+Cách để nhập cấu hình dạng trực tuyến hoàn toàn giống với dạng cục bộ. Tuy nhiên sau khi nhập xong, bạn sẽ chẳng thấy có gì hiện lên màn hình chính của phần mềm cả. Lúc này bạn hãy ấn vào dấu **3 chấm**, ấn `Cập nhật các gói đăng ký`. Lúc này trên màn hình sẽ xuất hiện các cấu hình.
+
+Cách sử dụng hoàn toàn tương tự như dạng cục bộ. Sau này, mỗi khi có thông báo, bạn chỉ cần cập nhật gói đăng ký là các cấu hình sẽ tự động được làm mới đồng bộ với cấu hình của nhà cung cấp. Hoặc bạn cũng có thể chọn tự động cập nhật mà tôi sẽ nói ở trong phần hướng dẫn tùy chỉnh phần mềm.
