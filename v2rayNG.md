@@ -77,6 +77,6 @@ Sau cùng bạn ấn vào nút dấu `✓` ở góc trên bên phải màn hình
 ### allow in secure
 > Đối với một số cấu hình có cổng (port) 443, có thể bạn sẽ phải thay đổi thiết lập này mới có thể kết nối được cấu hình.
 
-Để thay đổi, bạn làm tương tự với việc chính sửa sni. Lúc này kéo xuống một tí, bạn sẽ bắt gặp mục tên là `allowInsecure`, ấn vào và chỉnh thành `true` sau đó lưu lại là bạn có thể kết nối được đến cấu hình.
+Để thay đổi, bạn làm tương tự với việc chỉnh sửa sni. Lúc này kéo xuống một tí, bạn sẽ bắt gặp mục tên là `allowInsecure`, ấn vào và chỉnh thành `true` sau đó lưu lại là bạn có thể kết nối được đến cấu hình.
 
 ![1000000287](https://github.com/bruksama/psiphon/assets/42836598/5867eebd-df3e-4cc5-99de-fbe5de45f834)
