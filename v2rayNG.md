@@ -35,3 +35,20 @@ Bây giờ chúng ta sẽ tiến hành kiểm tra tốc độ phản hồi của
 ![1000000272](https://github.com/bruksama/psiphon/assets/42836598/c2c4cc28-dfda-4366-8b47-d5618af5db83)
 
 Để kết nối, hãy ấn vào chọn cấu hình có độ trễ phản hồi thấp nhất, sau đó ấn vào nút kết nối ở góc phía dưới màn hình.
+
+![1000000276](https://github.com/bruksama/psiphon/assets/42836598/074f1696-ad9f-4328-89de-aeaf08f35dbd)
+
+Lúc này màn hình sẽ hiện ra trạng thái kết nối của máy chủ.
+
+![1000000278](https://github.com/bruksama/psiphon/assets/42836598/f9663ac6-1bec-4f87-8bd5-706c21346299)
+
+![1000000280](https://github.com/bruksama/psiphon/assets/42836598/2881e8ab-1e3e-4bde-a7af-dfc41881e683)
+
+> Nếu trạng thái kết nối hiện ra như hình là bạn đã kết nối thành công và có thể sử dụng mạng một cách bình thường.
+
+#### Cấu hình dạng trực tuyến
+> Cấu hình dạng trực tuyến là cấu hình sẽ luôn thay đổi đồng bộ với sự thay đổi của nhà cung cấp VPN. Những cấu hình này được lưu trữ tại ngay máy chủ của họ, nếu họ có chỉnh sửa gì đến cấu hình thì nó sẽ được nhập vào phần mềm mà không cần phải sao chép và nhập thủ công.
+
+Cấu hình dạng trực tuyến thường có dạng là một liên kết (link) hoặc có dạng
+
+> sub://abc123def...
